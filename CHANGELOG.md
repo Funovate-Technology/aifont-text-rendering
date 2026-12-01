@@ -2,7 +2,7 @@
 
 Each release is archived on Zenodo with its own version DOI; [10.5281/zenodo.23815210](https://doi.org/10.5281/zenodo.23815210) always resolves to the latest. From v1.2.0 on, one release a month goes out with the [AI Text Rendering Leaderboard](https://aifont.ai/blog/ai-text-rendering-leaderboard), computed from the same export.
 
-## v1.2.0 (2026-12)
+## v1.2.0 (2026-12-01)
 
 November 2026 data, exported from the ledger on 2026-12-01 09:25 JST (last image generated 2026-11-30 14:17 UTC).
 
