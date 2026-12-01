@@ -2,35 +2,35 @@
  {
   "model": "GPT Image",
   "language": "ar",
-  "first_attempts": 246,
-  "correct": 206,
-  "incorrect": 21,
-  "unsure": 19,
-  "accuracy": 0.9075
+  "first_attempts": 263,
+  "correct": 225,
+  "incorrect": 18,
+  "unsure": 20,
+  "accuracy": 0.9259
  },
  {
   "model": "GPT Image",
   "language": "de",
-  "first_attempts": 284,
-  "correct": 282,
+  "first_attempts": 378,
+  "correct": 375,
   "incorrect": 2,
-  "unsure": 0,
-  "accuracy": 0.993
+  "unsure": 1,
+  "accuracy": 0.9947
  },
  {
   "model": "GPT Image",
   "language": "en",
-  "first_attempts": 283,
-  "correct": 279,
-  "incorrect": 3,
+  "first_attempts": 381,
+  "correct": 376,
+  "incorrect": 4,
   "unsure": 1,
-  "accuracy": 0.9894
+  "accuracy": 0.9895
  },
  {
   "model": "GPT Image",
   "language": "es",
-  "first_attempts": 282,
-  "correct": 281,
+  "first_attempts": 377,
+  "correct": 376,
   "incorrect": 0,
   "unsure": 1,
   "accuracy": 1.0
@@ -38,280 +38,280 @@
  {
   "model": "GPT Image",
   "language": "ja",
-  "first_attempts": 250,
-  "correct": 248,
-  "incorrect": 2,
+  "first_attempts": 271,
+  "correct": 270,
+  "incorrect": 1,
   "unsure": 0,
-  "accuracy": 0.992
+  "accuracy": 0.9963
  },
  {
   "model": "GPT Image",
   "language": "pt",
-  "first_attempts": 282,
-  "correct": 281,
+  "first_attempts": 378,
+  "correct": 377,
   "incorrect": 1,
   "unsure": 0,
-  "accuracy": 0.9965
+  "accuracy": 0.9974
  },
  {
   "model": "GPT Image",
   "language": "zh",
-  "first_attempts": 251,
-  "correct": 247,
-  "incorrect": 4,
+  "first_attempts": 270,
+  "correct": 267,
+  "incorrect": 3,
   "unsure": 0,
-  "accuracy": 0.9841
+  "accuracy": 0.9889
  },
  {
   "model": "Grok Imagine",
   "language": "ar",
-  "first_attempts": 247,
-  "correct": 181,
+  "first_attempts": 264,
+  "correct": 196,
   "incorrect": 44,
-  "unsure": 22,
-  "accuracy": 0.8044
+  "unsure": 24,
+  "accuracy": 0.8167
  },
  {
   "model": "Grok Imagine",
   "language": "de",
-  "first_attempts": 283,
-  "correct": 276,
-  "incorrect": 6,
-  "unsure": 1,
-  "accuracy": 0.9787
- },
- {
-  "model": "Grok Imagine",
-  "language": "en",
-  "first_attempts": 282,
-  "correct": 278,
-  "incorrect": 4,
-  "unsure": 0,
-  "accuracy": 0.9858
- },
- {
-  "model": "Grok Imagine",
-  "language": "es",
-  "first_attempts": 283,
-  "correct": 273,
-  "incorrect": 9,
-  "unsure": 1,
-  "accuracy": 0.9681
- },
- {
-  "model": "Grok Imagine",
-  "language": "ja",
-  "first_attempts": 250,
-  "correct": 228,
-  "incorrect": 21,
-  "unsure": 1,
-  "accuracy": 0.9157
- },
- {
-  "model": "Grok Imagine",
-  "language": "pt",
-  "first_attempts": 283,
-  "correct": 275,
+  "first_attempts": 379,
+  "correct": 371,
   "incorrect": 7,
   "unsure": 1,
-  "accuracy": 0.9752
+  "accuracy": 0.9815
+ },
+ {
+  "model": "Grok Imagine",
+  "language": "en",
+  "first_attempts": 380,
+  "correct": 376,
+  "incorrect": 3,
+  "unsure": 1,
+  "accuracy": 0.9921
+ },
+ {
+  "model": "Grok Imagine",
+  "language": "es",
+  "first_attempts": 379,
+  "correct": 367,
+  "incorrect": 10,
+  "unsure": 2,
+  "accuracy": 0.9735
+ },
+ {
+  "model": "Grok Imagine",
+  "language": "ja",
+  "first_attempts": 271,
+  "correct": 249,
+  "incorrect": 21,
+  "unsure": 1,
+  "accuracy": 0.9222
+ },
+ {
+  "model": "Grok Imagine",
+  "language": "pt",
+  "first_attempts": 379,
+  "correct": 369,
+  "incorrect": 8,
+  "unsure": 2,
+  "accuracy": 0.9788
  },
  {
   "model": "Grok Imagine",
   "language": "zh",
-  "first_attempts": 251,
-  "correct": 239,
-  "incorrect": 12,
+  "first_attempts": 270,
+  "correct": 259,
+  "incorrect": 11,
   "unsure": 0,
-  "accuracy": 0.9522
+  "accuracy": 0.9593
  },
  {
   "model": "Nano Banana",
   "language": "ar",
-  "first_attempts": 247,
-  "correct": 233,
-  "incorrect": 5,
-  "unsure": 9,
-  "accuracy": 0.979
- },
- {
-  "model": "Nano Banana",
-  "language": "de",
-  "first_attempts": 284,
-  "correct": 282,
-  "incorrect": 2,
-  "unsure": 0,
-  "accuracy": 0.993
- },
- {
-  "model": "Nano Banana",
-  "language": "en",
-  "first_attempts": 283,
-  "correct": 281,
-  "incorrect": 0,
-  "unsure": 2,
-  "accuracy": 1.0
- },
- {
-  "model": "Nano Banana",
-  "language": "es",
-  "first_attempts": 284,
-  "correct": 281,
-  "incorrect": 1,
-  "unsure": 2,
-  "accuracy": 0.9965
- },
- {
-  "model": "Nano Banana",
-  "language": "ja",
-  "first_attempts": 250,
-  "correct": 243,
+  "first_attempts": 264,
+  "correct": 247,
   "incorrect": 6,
+  "unsure": 11,
+  "accuracy": 0.9763
+ },
+ {
+  "model": "Nano Banana",
+  "language": "de",
+  "first_attempts": 380,
+  "correct": 376,
+  "incorrect": 4,
+  "unsure": 0,
+  "accuracy": 0.9895
+ },
+ {
+  "model": "Nano Banana",
+  "language": "en",
+  "first_attempts": 379,
+  "correct": 375,
+  "incorrect": 2,
+  "unsure": 2,
+  "accuracy": 0.9947
+ },
+ {
+  "model": "Nano Banana",
+  "language": "es",
+  "first_attempts": 380,
+  "correct": 375,
+  "incorrect": 3,
+  "unsure": 2,
+  "accuracy": 0.9921
+ },
+ {
+  "model": "Nano Banana",
+  "language": "ja",
+  "first_attempts": 271,
+  "correct": 263,
+  "incorrect": 7,
   "unsure": 1,
-  "accuracy": 0.9759
+  "accuracy": 0.9741
  },
  {
   "model": "Nano Banana",
   "language": "pt",
-  "first_attempts": 283,
-  "correct": 282,
-  "incorrect": 1,
-  "unsure": 0,
-  "accuracy": 0.9965
- },
- {
-  "model": "Nano Banana",
-  "language": "zh",
-  "first_attempts": 251,
-  "correct": 249,
+  "first_attempts": 379,
+  "correct": 377,
   "incorrect": 2,
   "unsure": 0,
-  "accuracy": 0.992
+  "accuracy": 0.9947
  },
  {
-  "model": "Qwen-Image",
-  "language": "ar",
-  "first_attempts": 248,
-  "correct": 58,
-  "incorrect": 174,
-  "unsure": 16,
-  "accuracy": 0.25
- },
- {
-  "model": "Qwen-Image",
-  "language": "de",
-  "first_attempts": 282,
-  "correct": 254,
-  "incorrect": 27,
-  "unsure": 1,
-  "accuracy": 0.9039
- },
- {
-  "model": "Qwen-Image",
-  "language": "en",
-  "first_attempts": 280,
-  "correct": 256,
-  "incorrect": 24,
-  "unsure": 0,
-  "accuracy": 0.9143
- },
- {
-  "model": "Qwen-Image",
-  "language": "es",
-  "first_attempts": 282,
-  "correct": 243,
-  "incorrect": 38,
-  "unsure": 1,
-  "accuracy": 0.8648
- },
- {
-  "model": "Qwen-Image",
-  "language": "ja",
-  "first_attempts": 250,
-  "correct": 154,
-  "incorrect": 96,
-  "unsure": 0,
-  "accuracy": 0.616
- },
- {
-  "model": "Qwen-Image",
-  "language": "pt",
-  "first_attempts": 282,
-  "correct": 245,
-  "incorrect": 36,
-  "unsure": 1,
-  "accuracy": 0.8719
- },
- {
-  "model": "Qwen-Image",
+  "model": "Nano Banana",
   "language": "zh",
-  "first_attempts": 250,
-  "correct": 223,
-  "incorrect": 27,
+  "first_attempts": 270,
+  "correct": 268,
+  "incorrect": 2,
   "unsure": 0,
-  "accuracy": 0.892
+  "accuracy": 0.9926
  },
  {
-  "model": "Seedream",
+  "model": "Qwen-Image",
   "language": "ar",
-  "first_attempts": 247,
-  "correct": 120,
-  "incorrect": 104,
-  "unsure": 23,
-  "accuracy": 0.5357
+  "first_attempts": 265,
+  "correct": 92,
+  "incorrect": 157,
+  "unsure": 16,
+  "accuracy": 0.3695
  },
  {
-  "model": "Seedream",
+  "model": "Qwen-Image",
   "language": "de",
-  "first_attempts": 277,
-  "correct": 248,
-  "incorrect": 29,
-  "unsure": 0,
-  "accuracy": 0.8953
- },
- {
-  "model": "Seedream",
-  "language": "en",
-  "first_attempts": 276,
-  "correct": 261,
-  "incorrect": 15,
-  "unsure": 0,
-  "accuracy": 0.9457
- },
- {
-  "model": "Seedream",
-  "language": "es",
-  "first_attempts": 277,
-  "correct": 254,
-  "incorrect": 23,
-  "unsure": 0,
-  "accuracy": 0.917
- },
- {
-  "model": "Seedream",
-  "language": "ja",
-  "first_attempts": 249,
-  "correct": 214,
+  "first_attempts": 377,
+  "correct": 342,
   "incorrect": 34,
   "unsure": 1,
-  "accuracy": 0.8629
+  "accuracy": 0.9096
+ },
+ {
+  "model": "Qwen-Image",
+  "language": "en",
+  "first_attempts": 378,
+  "correct": 350,
+  "incorrect": 28,
+  "unsure": 0,
+  "accuracy": 0.9259
+ },
+ {
+  "model": "Qwen-Image",
+  "language": "es",
+  "first_attempts": 376,
+  "correct": 328,
+  "incorrect": 47,
+  "unsure": 1,
+  "accuracy": 0.8747
+ },
+ {
+  "model": "Qwen-Image",
+  "language": "ja",
+  "first_attempts": 271,
+  "correct": 170,
+  "incorrect": 101,
+  "unsure": 0,
+  "accuracy": 0.6273
+ },
+ {
+  "model": "Qwen-Image",
+  "language": "pt",
+  "first_attempts": 378,
+  "correct": 328,
+  "incorrect": 49,
+  "unsure": 1,
+  "accuracy": 0.87
+ },
+ {
+  "model": "Qwen-Image",
+  "language": "zh",
+  "first_attempts": 269,
+  "correct": 244,
+  "incorrect": 25,
+  "unsure": 0,
+  "accuracy": 0.9071
+ },
+ {
+  "model": "Seedream",
+  "language": "ar",
+  "first_attempts": 264,
+  "correct": 147,
+  "incorrect": 93,
+  "unsure": 24,
+  "accuracy": 0.6125
+ },
+ {
+  "model": "Seedream",
+  "language": "de",
+  "first_attempts": 370,
+  "correct": 335,
+  "incorrect": 35,
+  "unsure": 0,
+  "accuracy": 0.9054
+ },
+ {
+  "model": "Seedream",
+  "language": "en",
+  "first_attempts": 371,
+  "correct": 352,
+  "incorrect": 19,
+  "unsure": 0,
+  "accuracy": 0.9488
+ },
+ {
+  "model": "Seedream",
+  "language": "es",
+  "first_attempts": 370,
+  "correct": 340,
+  "incorrect": 30,
+  "unsure": 0,
+  "accuracy": 0.9189
+ },
+ {
+  "model": "Seedream",
+  "language": "ja",
+  "first_attempts": 270,
+  "correct": 234,
+  "incorrect": 35,
+  "unsure": 1,
+  "accuracy": 0.8699
  },
  {
   "model": "Seedream",
   "language": "pt",
-  "first_attempts": 278,
-  "correct": 261,
-  "incorrect": 17,
+  "first_attempts": 371,
+  "correct": 349,
+  "incorrect": 22,
   "unsure": 0,
-  "accuracy": 0.9388
+  "accuracy": 0.9407
  },
  {
   "model": "Seedream",
   "language": "zh",
-  "first_attempts": 250,
-  "correct": 232,
-  "incorrect": 16,
+  "first_attempts": 269,
+  "correct": 250,
+  "incorrect": 17,
   "unsure": 2,
-  "accuracy": 0.9355
+  "accuracy": 0.9363
  }
 ]

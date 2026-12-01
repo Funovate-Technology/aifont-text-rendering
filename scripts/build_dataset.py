@@ -57,8 +57,20 @@ def query(sql):
     p = subprocess.run(SSH + [DB], input=sql, capture_output=True, text=True, timeout=1800)
     if p.returncode:
         raise RuntimeError(p.stderr.strip())
-    out = p.stdout
-    return [json.loads(line) for line in out.splitlines() if line.strip()]
+    # A field with a line break in it splits one JSON row across several output lines: join until the row parses.
+    rows, buf = [], ""
+    for line in p.stdout.split("\n"):
+        if not line.strip():
+            continue
+        buf = buf + ("\\n" if buf else "") + line
+        try:
+            rows.append(json.loads(buf))
+            buf = ""
+        except json.JSONDecodeError:
+            pass
+    if buf:
+        raise RuntimeError(f"unparsed output left over: {buf[:200]}")
+    return rows
 
 
 def fetch():
