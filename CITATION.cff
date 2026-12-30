@@ -8,9 +8,8 @@ authors:
 abstract: >-
   Images from five text-to-image models (GPT Image, Nano Banana, Grok Imagine,
   Seedream, Qwen-Image), each asked to write a given word in a given lettering
-  style, in eight languages and scripts. Every image is judged for whether the
-  text is spelled exactly as requested, with error types and the text actually
-  rendered. Prompts, upstream model versions and generation settings included.
+  style, in eight languages and scripts. Every image is judged for whether it
+  reads as the requested text, with error types and the text actually rendered. Prompts, upstream model versions and generation settings included.
 keywords:
   - text-to-image
   - text rendering

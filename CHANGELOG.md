@@ -2,6 +2,18 @@
 
 Each release is archived on Zenodo with its own version DOI; [10.5281/zenodo.23815210](https://doi.org/10.5281/zenodo.23815210) always resolves to the latest. From v1.2.0 on, one release a month goes out with the [AI Text Rendering Leaderboard](https://aifont.ai/blog/ai-text-rendering-leaderboard), computed from the same export.
 
+## v1.3.0 (not released yet)
+
+<!-- On release day: put in the date, the export time and the image / style counts. Drop "pending" below if AR-057 has been submitted by then. -->
+
+- New verdict `pending`. 99 Arabic images that already have one native verdict are being read by a second native speaker (batch AR-057), after the LingT2I authors' check raised questions about some of them. Until that is submitted they are left out of the accuracy table, and the README shows how far they could move each model's score. Then the second reader's clear call decides, an unsure one makes the record `unsure`, and both calls stay in `reviews`.
+- What counts as `correct` is now described the way we have been judging it: a native reader takes the image for the target word at a glance. The old wording asked every dot and mark to match, which was stricter than our verdicts. No verdict changes because of this.
+- `rendered_text` holds only what the image says. Reviewers' comments moved to the new field `rendered_note`.
+- 23 images that native speakers marked `incorrect` in v1.2.0 had an empty `error_types`; an AI assistant has filled them in from the images and the native reviewers' notes.
+- `data/summary.json` has three more fields: `pending`, and `accuracy_low` / `accuracy_high`, the accuracy if every pending image turned out wrong / right.
+- README and SCHEMA: `language` is the language of the prompt, not of the text in the image. New section on the LingT2I experiment that used this dataset.
+- Scripts: one function decides the verdict from native reviews, used by both `build_dataset.py` and `merge_native_review.py`, with tests in `tests/`.
+
 ## v1.2.0 (2026-12-01)
 
 November 2026 data, exported from the ledger on 2026-12-01 09:25 JST (last image generated 2026-11-30 14:17 UTC).

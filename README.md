@@ -51,6 +51,7 @@ AI has only truly practised a handful of scripts. In the others, the result ofte
   "text_verdict": "correct",
   "error_types": [],
   "rendered_text": null,
+  "rendered_note": null,
   "reviews": [
     { "reviewer": "ai", "text_verdict": "correct", "native_speaker": false, "zoomed": false },
     { "reviewer": "maintainer", "text_verdict": "correct", "native_speaker": false, "zoomed": true }
@@ -70,10 +71,11 @@ Field by field in [SCHEMA.md](SCHEMA.md). The prompt text is in `data/prompts.js
 
 ## How the text was judged
 
-- `correct` means every letter, stroke, dot and diacritic matches `target_text`. Upper or lower case alone does not make it wrong unless the prompt asked for one.
-- `incorrect` records what kind of mistake it was (`error_types`) and, for spelling mistakes, what the image actually says (`rendered_text`).
+- `correct` means a native reader would take the image for `target_text` at a glance. Added vowel marks, decoration (a ♡ after the word) and unusual letter shapes do not make it wrong, and neither does a missing dot or stroke if the word still reads as itself at once. To be `incorrect`, it has to read as something else: a letter added, missing, swapped or out of order, or extra words as noticeable as the target. Traditional characters in a Chinese word are fine. Upper or lower case alone does not make it wrong unless the prompt asked for one.
+- `incorrect` records what kind of mistake it was (`error_types`) and, for spelling mistakes, what the image actually says (`rendered_text`). Comments the reviewer added are in `rendered_note`, mostly in Chinese.
 - Every image was first judged by an AI assistant. A person then went through the ones most likely to be misjudged: every image the AI marked wrong or unsure, every Arabic image, CJK images the AI had only seen on a contact sheet, plus a random sample of the rest. The sample of 50 matched the AI on all 50, so the other AI-only verdicts are kept, with `human_reviewed: false`.
 - That person was not a native speaker of most of these languages. Native Arabic speakers have reviewed the Arabic images in batch AR-001 and in 26 of the 52 batches added in 2026-11 (see Native review). Where a native speaker is sure, their call decides `text_verdict`. Images that are still disputed are `unsure` with `disputed: true` and left out of the accuracy table.
+- 99 Arabic images from v1.2.0 get a second native reader (batch AR-057), because an outside check (see [Used in research](#used-in-research)) raised questions about some of them. Until that reader submits they are `pending` and left out of the accuracy table. After that the second reader's clear call decides, and if the second reader can't tell, the verdict is `unsure`. Both calls stay in `reviews`.
 - `reviews` lists each reviewer's own call, so you can weigh them yourself. This is not a 100% verified ground truth, and it isn't presented as one.
 
 ## Help fix it
@@ -100,7 +102,8 @@ Each batch covers one language. For every image you see the word the model was a
 |---|---|---|---|---|
 | [AR-001](https://aifont.ai/native-review/AR-001) | Arabic | 291 | Every Arabic first attempt behind the accuracy table (v1.0.0) | [Reviewed](audits/AR-001/results.csv) by a native Arabic speaker, merged |
 | [JA-001](https://aifont.ai/native-review/JA-001) | Japanese | 295 | Every Japanese first attempt behind the accuracy table (v1.0.0) | Open |
-| AR-002 – AR-053 | Arabic | 1,557 | 2026-11 update: every new Arabic image in the accuracy table, then the other new ones | 26 batches reviewed and merged (v1.2.0, results in `audits/<batch>/results.csv`); the rest open |
+| AR-002 – AR-053 | Arabic | 1,557 | 2026-11 update: every new Arabic image in the accuracy table, then the other new ones | 26 batches reviewed and merged in v1.2.0, 2 more in v1.3.0 (results in `audits/<batch>/results.csv`); the rest open |
+| AR-057 | Arabic | 99 | A second native reading of images already reviewed in AR-001, 002, 005 and 007 – 010 | By invitation; results decide the verdict of these images |
 | JA-002 – JA-010 | Japanese | 252 | 2026-11 update: images the AI judged wrong or unsure, never checked zoomed in, plus a random spot check | Open |
 | ZH-001 – ZH-006 | Chinese | 152 | Same as above, Chinese | Open |
 | EN-001 – EN-002, ES-001 – ES-002, PT-001 – PT-002, DE-001 – DE-002 | English, Spanish, Portuguese, German | 191 | 2026-11 update: images the AI judged wrong or unsure, plus a random spot check | Open |
@@ -117,7 +120,27 @@ Every batch you submit earns a certificate of contribution. It shows your name, 
 
 ## Counting accuracy
 
-Use first attempts only (`"attempt": "first"`). Retries exist because the first try failed, and extra samples were drawn after a correct one, so both lean toward correct. To compare models, also keep to the published styles (`"purpose": "published"`) and the prompt version each style uses now: new styles were drafted on one model before all five ran. `data/summary.json` and the table above are filtered that way, and leave out disputed images. Most verdicts so far come from an AI reviewer (see `reviews` in each record); the batches under Native review are where people check them. Report counts, not percentages.
+Use first attempts only (`"attempt": "first"`). Retries exist because the first try failed, and extra samples were drawn after a correct one, so both lean toward correct. To compare models, also keep to the published styles (`"purpose": "published"`) and the prompt version each style uses now: new styles were drafted on one model before all five ran. `data/summary.json` and the table above are filtered that way, and leave out disputed and pending images. Most verdicts so far come from an AI reviewer (see `reviews` in each record); the batches under Native review are where people check them. Report counts, not percentages.
+
+## Working with the text fields
+
+- **`language` is the language of the prompt, not of the text in the image.** Arabic calligraphy styles write Arabic words from English, German or Japanese prompts too. To get every image with Arabic text, check that `target_text` is in Arabic script; filtering on `language == "ar"` misses the others.
+- Use `text_verdict` as the label. `rendered_text` is what a reviewer read, not a careful transcript: it can be approximate, and it is `null` when the image is unreadable or was only described in words (`rendered_note`).
+
+## Used in research
+
+[LingT2I](https://github.com/RISys-Lab/LingT2I) is a benchmark for multilingual text-to-image generation. In December 2026 its authors checked the OCR step of their text rendering evaluation against v1.2.0 of this dataset, on images a person had judged ([full results](https://github.com/RISys-Lab/LingT2I/issues/1#issuecomment-8016400342)). The reader was Claude Opus 5.6.
+
+| Text in the image | Images | OCR agrees with our verdict | Incorrect images OCR flagged | Correct images OCR flagged |
+|---|---:|---:|---:|---:|
+| Arabic, judged by native speakers | 1,042 | 909 (87.2%, kappa 0.72) | 297 of 357 | 73 of 685 |
+| Japanese, judged by us, not native speakers | 138 | 122 (88.4%, kappa 0.74) | 39 of 49 | 6 of 89 |
+
+For Arabic, OCR ranked the five models in the same order as the native speakers did, with rates at most 2.75 points apart. Dots and diacritics were its weak spot: it caught 66 of 93 such errors. With an open-weight reader, Qwen4-35B-A3B, agreement on Arabic fell to 63.9%. Our own AI reviewer is also a Claude model, so its agreement with this reader is not independent evidence.
+
+Their check also pointed us to the images now in batch AR-057, so some of the verdicts behind these figures may change.
+
+> Sicheng Zhang, Zhonghao Yan, Binzhu Xie, Shi Qiu, Muzammal Naseer, Naveed Akhtar, Mubarak Shah. *On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation.* Proceedings of the 34th ACM International Conference on Multimedia, 2026, pp. 14751–14760. [doi:10.1145/3767308.3835058](https://doi.org/10.1145/3767308.3835058) · [arXiv:2608.11002](https://arxiv.org/abs/2608.11002)
 
 ## Monthly leaderboard
 
