@@ -6,26 +6,37 @@ Every image we generate for **[aifont.ai](https://aifont.ai)** is checked letter
 
 <!-- stats -->
 ```
-13,968   images
-13,594   with a text verdict (AI reviewer or person)
-   422   lettering styles
+14,417   images
+13,944   with a text verdict (AI reviewer or person)
+   453   lettering styles
      8   languages
      6   image models
- 1,535   also reviewed by a person
+ 1,595   also reviewed by a person
     40   disputed, waiting for a native speaker
+    99   pending, waiting for a second native speaker
 ```
 
 Correct / judged. First attempts with the current prompt of each published style, so every model got the same prompts:
 
 | Language | GPT Image | Nano Banana | Grok Imagine | Seedream | Qwen-Image |
 |---|---:|---:|---:|---:|---:|
-| English | 376/380 | 375/377 | 376/379 | 352/371 | 350/378 |
-| German | 375/377 | 376/380 | 371/378 | 335/370 | 342/376 |
-| Spanish | 376/376 | 375/378 | 367/377 | 340/370 | 328/375 |
-| Portuguese | 377/378 | 377/379 | 369/377 | 349/371 | 328/377 |
-| Chinese (Simplified) | 267/270 | 268/270 | 259/270 | 250/267 | 244/269 |
-| Japanese | 270/271 | 263/270 | 249/270 | 234/269 | 170/271 |
-| Arabic | 225/243 | 247/253 | 196/240 | 147/240 | 92/249 |
+| English | 406/411 | 405/407 | 404/408 | 379/400 | 377/406 |
+| German | 380/383 | 382/386 | 376/383 | 340/375 | 346/380 |
+| Spanish | 406/407 | 405/409 | 397/407 | 369/400 | 356/404 |
+| Portuguese | 385/387 | 383/386 | 376/385 | 357/379 | 336/385 |
+| Chinese (Simplified) | 266/269 | 268/270 | 258/269 | 249/266 | 242/267 |
+| Japanese | 269/270 | 263/270 | 249/269 | 233/268 | 168/269 |
+| Arabic | 220/238 | 246/252 | 189/232 | 126/213 | 68/216 |
+
+99 images are `pending`: a second native Arabic speaker is reading them, and they are left out above until then. What that could change, over every image with Arabic text, whatever language its prompt is in:
+
+| Model | Pending in the count | Correct / judged without them | If all pending are wrong – all right |
+|---|---:|---:|---:|
+| GPT Image | 7 | 245/266 (92.1%) | 89.7% – 92.3% |
+| Nano Banana | 1 | 268/280 (95.7%) | 95.4% – 95.7% |
+| Grok Imagine | 14 | 196/255 (76.9%) | 72.9% – 78.1% |
+| Seedream | 33 | 127/236 (53.8%) | 47.2% – 59.5% |
+| Qwen-Image | 44 | 64/236 (27.1%) | 22.9% – 38.6% |
 <!-- /stats -->
 
 ### AI shouldn't get your language wrong
@@ -144,7 +155,7 @@ Their check also pointed us to the images now in batch AR-057, so some of the ve
 
 ## Monthly leaderboard
 
-Each month the accuracy numbers are published as the [AI Text Rendering Leaderboard](https://aifont.ai/blog/ai-text-rendering-leaderboard), computed from the dataset version released the same day. The changes in each version are in [CHANGELOG.md](CHANGELOG.md).
+Each month the accuracy numbers are published as the [AI Text Rendering Leaderboard](https://aifont.ai/blog/ai-text-rendering-leaderboard), computed from the dataset version released the same day. It groups images by the script of the word instead of the prompt language, and leaves out styles that are no longer live on aifont.ai, so a count can differ by an image or two from the tables above. The changes in each version are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Files
 

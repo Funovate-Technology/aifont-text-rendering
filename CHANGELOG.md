@@ -2,10 +2,12 @@
 
 Each release is archived on Zenodo with its own version DOI; [10.5281/zenodo.23815210](https://doi.org/10.5281/zenodo.23815210) always resolves to the latest. From v1.2.0 on, one release a month goes out with the [AI Text Rendering Leaderboard](https://aifont.ai/blog/ai-text-rendering-leaderboard), computed from the same export.
 
-## v1.3.0 (not released yet)
+## v1.3.0 (2027-01-01)
 
-<!-- On release day: put in the date, the export time and the image / style counts. Drop "pending" below if AR-057 has been submitted by then. -->
+December 2026 data, exported from the ledger on 2027-01-01 10:04 JST (last image generated 2026-12-30 13:56 UTC).
 
+- 14,417 images across 453 lettering styles (v1.2.0: 13,968 images, 422 styles). 13,944 have a text verdict. All 449 new images ask for text in Latin letters, and only an AI reviewer has checked them.
+- Native Arabic review: results from 2 more batches (AR-017, AR-021) are merged, 60 answers. One verdict changed because of them: record 10207, from `correct` to `incorrect`. 1,595 images have been reviewed by a person (v1.2.0: 1,535).
 - New verdict `pending`. 99 Arabic images that already have one native verdict are being read by a second native speaker (batch AR-057), after the LingT2I authors' check raised questions about some of them. Until that is submitted they are left out of the accuracy table, and the README shows how far they could move each model's score. Then the second reader's clear call decides, an unsure one makes the record `unsure`, and both calls stay in `reviews`.
 - What counts as `correct` is now described the way we have been judging it: a native reader takes the image for the target word at a glance. The old wording asked every dot and mark to match, which was stricter than our verdicts. No verdict changes because of this.
 - `rendered_text` holds only what the image says. Reviewers' comments moved to the new field `rendered_note`.
@@ -15,6 +17,8 @@ Each release is archived on Zenodo with its own version DOI; [10.5281/zenodo.238
 - Scripts: one function decides the verdict from native reviews, used by both `build_dataset.py` and `merge_native_review.py`, with tests in `tests/`.
 
 ## v1.2.0 (2026-12-01)
+
+Version DOI: [10.5281/zenodo.24703433](https://doi.org/10.5281/zenodo.24703433).
 
 November 2026 data, exported from the ledger on 2026-12-01 09:25 JST (last image generated 2026-11-30 14:17 UTC).
 

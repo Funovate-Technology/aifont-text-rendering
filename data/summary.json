@@ -3,163 +3,217 @@
   "model": "GPT Image",
   "language": "ar",
   "first_attempts": 263,
-  "correct": 225,
+  "correct": 220,
   "incorrect": 18,
   "unsure": 20,
-  "accuracy": 0.9259
+  "pending": 5,
+  "accuracy": 0.9244,
+  "accuracy_low": 0.9053,
+  "accuracy_high": 0.9259
  },
  {
   "model": "GPT Image",
   "language": "de",
-  "first_attempts": 378,
-  "correct": 375,
-  "incorrect": 2,
+  "first_attempts": 384,
+  "correct": 380,
+  "incorrect": 3,
   "unsure": 1,
-  "accuracy": 0.9947
+  "pending": 0,
+  "accuracy": 0.9922,
+  "accuracy_low": 0.9922,
+  "accuracy_high": 0.9922
  },
  {
   "model": "GPT Image",
   "language": "en",
-  "first_attempts": 381,
-  "correct": 376,
-  "incorrect": 4,
+  "first_attempts": 412,
+  "correct": 406,
+  "incorrect": 5,
   "unsure": 1,
-  "accuracy": 0.9895
+  "pending": 0,
+  "accuracy": 0.9878,
+  "accuracy_low": 0.9878,
+  "accuracy_high": 0.9878
  },
  {
   "model": "GPT Image",
   "language": "es",
-  "first_attempts": 377,
-  "correct": 376,
-  "incorrect": 0,
+  "first_attempts": 408,
+  "correct": 406,
+  "incorrect": 1,
   "unsure": 1,
-  "accuracy": 1.0
+  "pending": 0,
+  "accuracy": 0.9975,
+  "accuracy_low": 0.9975,
+  "accuracy_high": 0.9975
  },
  {
   "model": "GPT Image",
   "language": "ja",
   "first_attempts": 271,
-  "correct": 270,
+  "correct": 269,
   "incorrect": 1,
   "unsure": 0,
-  "accuracy": 0.9963
+  "pending": 1,
+  "accuracy": 0.9963,
+  "accuracy_low": 0.9926,
+  "accuracy_high": 0.9963
  },
  {
   "model": "GPT Image",
   "language": "pt",
-  "first_attempts": 378,
-  "correct": 377,
-  "incorrect": 1,
+  "first_attempts": 387,
+  "correct": 385,
+  "incorrect": 2,
   "unsure": 0,
-  "accuracy": 0.9974
+  "pending": 0,
+  "accuracy": 0.9948,
+  "accuracy_low": 0.9948,
+  "accuracy_high": 0.9948
  },
  {
   "model": "GPT Image",
   "language": "zh",
   "first_attempts": 270,
-  "correct": 267,
+  "correct": 266,
   "incorrect": 3,
   "unsure": 0,
-  "accuracy": 0.9889
+  "pending": 1,
+  "accuracy": 0.9888,
+  "accuracy_low": 0.9852,
+  "accuracy_high": 0.9889
  },
  {
   "model": "Grok Imagine",
   "language": "ar",
   "first_attempts": 264,
-  "correct": 196,
-  "incorrect": 44,
+  "correct": 189,
+  "incorrect": 43,
   "unsure": 24,
-  "accuracy": 0.8167
+  "pending": 8,
+  "accuracy": 0.8147,
+  "accuracy_low": 0.7875,
+  "accuracy_high": 0.8208
  },
  {
   "model": "Grok Imagine",
   "language": "de",
-  "first_attempts": 379,
-  "correct": 371,
+  "first_attempts": 385,
+  "correct": 376,
   "incorrect": 7,
   "unsure": 1,
-  "accuracy": 0.9815
+  "pending": 1,
+  "accuracy": 0.9817,
+  "accuracy_low": 0.9792,
+  "accuracy_high": 0.9818
  },
  {
   "model": "Grok Imagine",
   "language": "en",
-  "first_attempts": 380,
-  "correct": 376,
-  "incorrect": 3,
+  "first_attempts": 410,
+  "correct": 404,
+  "incorrect": 4,
   "unsure": 1,
-  "accuracy": 0.9921
+  "pending": 1,
+  "accuracy": 0.9902,
+  "accuracy_low": 0.9878,
+  "accuracy_high": 0.9902
  },
  {
   "model": "Grok Imagine",
   "language": "es",
-  "first_attempts": 379,
-  "correct": 367,
+  "first_attempts": 410,
+  "correct": 397,
   "incorrect": 10,
   "unsure": 2,
-  "accuracy": 0.9735
+  "pending": 1,
+  "accuracy": 0.9754,
+  "accuracy_low": 0.973,
+  "accuracy_high": 0.9755
  },
  {
   "model": "Grok Imagine",
   "language": "ja",
   "first_attempts": 271,
   "correct": 249,
-  "incorrect": 21,
+  "incorrect": 20,
   "unsure": 1,
-  "accuracy": 0.9222
+  "pending": 1,
+  "accuracy": 0.9257,
+  "accuracy_low": 0.9222,
+  "accuracy_high": 0.9259
  },
  {
   "model": "Grok Imagine",
   "language": "pt",
-  "first_attempts": 379,
-  "correct": 369,
-  "incorrect": 8,
+  "first_attempts": 388,
+  "correct": 376,
+  "incorrect": 9,
   "unsure": 2,
-  "accuracy": 0.9788
+  "pending": 1,
+  "accuracy": 0.9766,
+  "accuracy_low": 0.9741,
+  "accuracy_high": 0.9767
  },
  {
   "model": "Grok Imagine",
   "language": "zh",
   "first_attempts": 270,
-  "correct": 259,
+  "correct": 258,
   "incorrect": 11,
   "unsure": 0,
-  "accuracy": 0.9593
+  "pending": 1,
+  "accuracy": 0.9591,
+  "accuracy_low": 0.9556,
+  "accuracy_high": 0.9593
  },
  {
   "model": "Nano Banana",
   "language": "ar",
   "first_attempts": 264,
-  "correct": 247,
+  "correct": 246,
   "incorrect": 6,
   "unsure": 11,
-  "accuracy": 0.9763
+  "pending": 1,
+  "accuracy": 0.9762,
+  "accuracy_low": 0.9723,
+  "accuracy_high": 0.9763
  },
  {
   "model": "Nano Banana",
   "language": "de",
-  "first_attempts": 380,
-  "correct": 376,
+  "first_attempts": 386,
+  "correct": 382,
   "incorrect": 4,
   "unsure": 0,
-  "accuracy": 0.9895
+  "pending": 0,
+  "accuracy": 0.9896,
+  "accuracy_low": 0.9896,
+  "accuracy_high": 0.9896
  },
  {
   "model": "Nano Banana",
   "language": "en",
-  "first_attempts": 379,
-  "correct": 375,
+  "first_attempts": 409,
+  "correct": 405,
   "incorrect": 2,
   "unsure": 2,
-  "accuracy": 0.9947
+  "pending": 0,
+  "accuracy": 0.9951,
+  "accuracy_low": 0.9951,
+  "accuracy_high": 0.9951
  },
  {
   "model": "Nano Banana",
   "language": "es",
-  "first_attempts": 380,
-  "correct": 375,
-  "incorrect": 3,
+  "first_attempts": 411,
+  "correct": 405,
+  "incorrect": 4,
   "unsure": 2,
-  "accuracy": 0.9921
+  "pending": 0,
+  "accuracy": 0.9902,
+  "accuracy_low": 0.9902,
+  "accuracy_high": 0.9902
  },
  {
   "model": "Nano Banana",
@@ -168,16 +222,22 @@
   "correct": 263,
   "incorrect": 7,
   "unsure": 1,
-  "accuracy": 0.9741
+  "pending": 0,
+  "accuracy": 0.9741,
+  "accuracy_low": 0.9741,
+  "accuracy_high": 0.9741
  },
  {
   "model": "Nano Banana",
   "language": "pt",
-  "first_attempts": 379,
-  "correct": 377,
-  "incorrect": 2,
+  "first_attempts": 386,
+  "correct": 383,
+  "incorrect": 3,
   "unsure": 0,
-  "accuracy": 0.9947
+  "pending": 0,
+  "accuracy": 0.9922,
+  "accuracy_low": 0.9922,
+  "accuracy_high": 0.9922
  },
  {
   "model": "Nano Banana",
@@ -186,132 +246,177 @@
   "correct": 268,
   "incorrect": 2,
   "unsure": 0,
-  "accuracy": 0.9926
+  "pending": 0,
+  "accuracy": 0.9926,
+  "accuracy_low": 0.9926,
+  "accuracy_high": 0.9926
  },
  {
   "model": "Qwen-Image",
   "language": "ar",
   "first_attempts": 265,
-  "correct": 92,
-  "incorrect": 157,
+  "correct": 68,
+  "incorrect": 148,
   "unsure": 16,
-  "accuracy": 0.3695
+  "pending": 33,
+  "accuracy": 0.3148,
+  "accuracy_low": 0.2731,
+  "accuracy_high": 0.4056
  },
  {
   "model": "Qwen-Image",
   "language": "de",
-  "first_attempts": 377,
-  "correct": 342,
+  "first_attempts": 383,
+  "correct": 346,
   "incorrect": 34,
   "unsure": 1,
-  "accuracy": 0.9096
+  "pending": 2,
+  "accuracy": 0.9105,
+  "accuracy_low": 0.9058,
+  "accuracy_high": 0.911
  },
  {
   "model": "Qwen-Image",
   "language": "en",
-  "first_attempts": 378,
-  "correct": 350,
-  "incorrect": 28,
+  "first_attempts": 408,
+  "correct": 377,
+  "incorrect": 29,
   "unsure": 0,
-  "accuracy": 0.9259
+  "pending": 2,
+  "accuracy": 0.9286,
+  "accuracy_low": 0.924,
+  "accuracy_high": 0.9289
  },
  {
   "model": "Qwen-Image",
   "language": "es",
-  "first_attempts": 376,
-  "correct": 328,
-  "incorrect": 47,
+  "first_attempts": 407,
+  "correct": 356,
+  "incorrect": 48,
   "unsure": 1,
-  "accuracy": 0.8747
+  "pending": 2,
+  "accuracy": 0.8812,
+  "accuracy_low": 0.8768,
+  "accuracy_high": 0.8818
  },
  {
   "model": "Qwen-Image",
   "language": "ja",
   "first_attempts": 271,
-  "correct": 170,
+  "correct": 168,
   "incorrect": 101,
   "unsure": 0,
-  "accuracy": 0.6273
+  "pending": 2,
+  "accuracy": 0.6245,
+  "accuracy_low": 0.6199,
+  "accuracy_high": 0.6273
  },
  {
   "model": "Qwen-Image",
   "language": "pt",
-  "first_attempts": 378,
-  "correct": 328,
+  "first_attempts": 387,
+  "correct": 336,
   "incorrect": 49,
   "unsure": 1,
-  "accuracy": 0.87
+  "pending": 1,
+  "accuracy": 0.8727,
+  "accuracy_low": 0.8705,
+  "accuracy_high": 0.8731
  },
  {
   "model": "Qwen-Image",
   "language": "zh",
   "first_attempts": 269,
-  "correct": 244,
+  "correct": 242,
   "incorrect": 25,
   "unsure": 0,
-  "accuracy": 0.9071
+  "pending": 2,
+  "accuracy": 0.9064,
+  "accuracy_low": 0.8996,
+  "accuracy_high": 0.9071
  },
  {
   "model": "Seedream",
   "language": "ar",
   "first_attempts": 264,
-  "correct": 147,
-  "incorrect": 93,
+  "correct": 126,
+  "incorrect": 87,
   "unsure": 24,
-  "accuracy": 0.6125
+  "pending": 27,
+  "accuracy": 0.5915,
+  "accuracy_low": 0.525,
+  "accuracy_high": 0.6375
  },
  {
   "model": "Seedream",
   "language": "de",
-  "first_attempts": 370,
-  "correct": 335,
+  "first_attempts": 376,
+  "correct": 340,
   "incorrect": 35,
   "unsure": 0,
-  "accuracy": 0.9054
+  "pending": 1,
+  "accuracy": 0.9067,
+  "accuracy_low": 0.9043,
+  "accuracy_high": 0.9069
  },
  {
   "model": "Seedream",
   "language": "en",
-  "first_attempts": 371,
-  "correct": 352,
-  "incorrect": 19,
+  "first_attempts": 401,
+  "correct": 379,
+  "incorrect": 21,
   "unsure": 0,
-  "accuracy": 0.9488
+  "pending": 1,
+  "accuracy": 0.9475,
+  "accuracy_low": 0.9451,
+  "accuracy_high": 0.9476
  },
  {
   "model": "Seedream",
   "language": "es",
-  "first_attempts": 370,
-  "correct": 340,
-  "incorrect": 30,
+  "first_attempts": 401,
+  "correct": 369,
+  "incorrect": 31,
   "unsure": 0,
-  "accuracy": 0.9189
+  "pending": 1,
+  "accuracy": 0.9225,
+  "accuracy_low": 0.9202,
+  "accuracy_high": 0.9227
  },
  {
   "model": "Seedream",
   "language": "ja",
   "first_attempts": 270,
-  "correct": 234,
+  "correct": 233,
   "incorrect": 35,
   "unsure": 1,
-  "accuracy": 0.8699
+  "pending": 1,
+  "accuracy": 0.8694,
+  "accuracy_low": 0.8662,
+  "accuracy_high": 0.8699
  },
  {
   "model": "Seedream",
   "language": "pt",
-  "first_attempts": 371,
-  "correct": 349,
+  "first_attempts": 380,
+  "correct": 357,
   "incorrect": 22,
   "unsure": 0,
-  "accuracy": 0.9407
+  "pending": 1,
+  "accuracy": 0.942,
+  "accuracy_low": 0.9395,
+  "accuracy_high": 0.9421
  },
  {
   "model": "Seedream",
   "language": "zh",
   "first_attempts": 269,
-  "correct": 250,
+  "correct": 249,
   "incorrect": 17,
   "unsure": 2,
-  "accuracy": 0.9363
+  "pending": 1,
+  "accuracy": 0.9361,
+  "accuracy_low": 0.9326,
+  "accuracy_high": 0.9363
  }
 ]

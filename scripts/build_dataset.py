@@ -124,6 +124,11 @@ def as_list(v):
     return json.loads(v) if isinstance(v, str) else (v or [])
 
 
+def is_clerical(r):
+    """A bookkeeping row: it copies an earlier review to fix a website display flag, and nobody looked at the image again. Not a review."""
+    return "代办" in r["reviewer"]
+
+
 def who(r):
     """Public label of a reviewer. Native-speaker confirmations were logged under the AI assistant's name; they came from a maintainer."""
     if r["reviewer"] in AI_REVIEWERS:
@@ -141,7 +146,8 @@ def opinions(rs):
     here the two sides are the AI's last call before the human pass and the human's own call."""
     last = {}
     for r in rs or []:
-        last[who(r)] = r
+        if not is_clerical(r):
+            last[who(r)] = r
     out = []
     for name, r in last.items():
         v = text_verdict(r)
@@ -260,7 +266,7 @@ def ledger_judgement(rs, target):
         "observations": as_list(r["observations"]) if r else [],
         "reviews": opinions(rs),
         "disputed": bool(r) and text_verdict(r) == "unsure" and "有争议" in (r.get("detail") or ""),
-        "human_reviewed": any(who(x) != "ai" for x in rs or []),
+        "human_reviewed": any(who(x) != "ai" for x in rs or [] if not is_clerical(x)),
     }
 
 
