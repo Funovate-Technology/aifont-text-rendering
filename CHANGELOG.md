@@ -13,7 +13,7 @@ December 2026 data, exported from the ledger on 2027-01-01 10:04 JST (last image
 - `rendered_text` holds only what the image says. Reviewers' comments moved to the new field `rendered_note`.
 - 23 images that native speakers marked `incorrect` in v1.2.0 had an empty `error_types`; an AI assistant has filled them in from the images and the native reviewers' notes.
 - `data/summary.json` has three more fields: `pending`, and `accuracy_low` / `accuracy_high`, the accuracy if every pending image turned out wrong / right.
-- README and SCHEMA: `language` is the language of the prompt, not of the text in the image. New section on the LingT2I experiment that used this dataset.
+- README and SCHEMA: `language` is the language of the prompt, not of the text in the image. New section on the LingT2I experiment that used this dataset. Steps to reproduce the monthly leaderboard, from this version or from v1.2.0, and how far the Arabic batches have got.
 - Scripts: one function decides the verdict from native reviews, used by both `build_dataset.py` and `merge_native_review.py`, with tests in `tests/`.
 
 ## v1.2.0 (2026-12-01)

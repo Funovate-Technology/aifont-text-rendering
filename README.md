@@ -121,6 +121,8 @@ Each batch covers one language. For every image you see the word the model was a
 
 The 2026-11 batches are small on purpose: about 30 images each, roughly 10 minutes. Invited reviewers can take any open batch in their language at [aifont.ai/native-review](https://aifont.ai/native-review); the earlier batches in each language hold the images behind the accuracy table.
 
+How far the Arabic batches have got in v1.3.0: 29 of AR-001 – AR-053 are submitted, 1,131 images, all first attempts; 1,130 of them count on the [monthly leaderboard](#monthly-leaderboard), which has 1,479 Arabic images. The 24 open batches hold 717 images, and 365 of those are retries or extra samples that the leaderboard doesn't count. That is why progress in batches and progress in images differ. AR-002 – AR-011 hold images the AI reviewer had called wrong, so those were read first: 462 of the 485 leaderboard images it called wrong have a native verdict, and 668 of the 893 it called right.
+
 The image list of each batch is in [`audits/<batch>/items.csv`](audits/), submitted results in `audits/<batch>/results.csv`.
 
 ### Certificate of contribution
@@ -156,6 +158,15 @@ Their check also pointed us to the images now in batch AR-057, so some of the ve
 ## Monthly leaderboard
 
 Each month the accuracy numbers are published as the [AI Text Rendering Leaderboard](https://aifont.ai/blog/ai-text-rendering-leaderboard), computed from the dataset version released the same day. It groups images by the script of the word instead of the prompt language, and leaves out styles that are no longer live on aifont.ai, so a count can differ by an image or two from the tables above. The changes in each version are in [CHANGELOG.md](CHANGELOG.md).
+
+To get the leaderboard's numbers from `data/generations.jsonl`:
+
+1. Keep `purpose == "published"`, `attempt == "first"` and the five models in the accuracy table.
+2. For each `style` and `language`, keep only the `prompt_hash` of the published record with the highest `id` (the current prompt).
+3. Drop the styles that are offline: `cybercab-scrawl`, `pacman-font` and `world-of-warcraft-font`.
+4. Count `correct` / (`correct` + `incorrect`). Group by the script of `target_text`; for the Past months table, by the month of `generated_at` (UTC).
+
+To get the October and November 2026 rows from v1.2.0 instead, do the same with its files and also drop the 99 `record_id`s in `audits/AR-057/items.csv` (added in v1.3.0). Everything matches except Nano Banana in November, 1,773 of 1,795 instead of 1,772, because record 10207 has been `incorrect` since v1.3.0.
 
 ## Files
 
